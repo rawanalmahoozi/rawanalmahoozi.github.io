@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Medication Tracker | Rawan Almahoozi</title>
+<meta name="description" content="A multi-page Streamlit application for managing personal medications: ingredient lookup with the NIH RxNorm API, intake logging, refill and expiry alerts, and an AI interaction advisor. Built by Rawan Almahoozi.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Digital Medication Tracker | Rawan Almahoozi">
+<meta property="og:description" content="Streamlit medication manager with RxNorm ingredient lookup and an AI interaction advisor.">
+<meta property="og:image" content="../assets/img/medication/add.webp">
+<meta name="theme-color" content="#F4EEE3">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}document.documentElement.classList.add("js");})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Rawan <em>Almahoozi</em></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html#overview">Overview</a></li>
+        <li><a href="../index.html#projects" aria-current="true">Projects</a></li>
+        <li><a href="../index.html#journey">Journey</a></li>
+        <li><a href="../index.html#skills">Skills</a></li>
+        <li><a href="../index.html#education">Education</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn theme-btn" type="button" aria-label="Switch colour theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        Menu
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap crumbs"><a href="../index.html#projects">← All projects</a></div>
+
+  <section class="p-hero">
+    <div class="wrap">
+      <p class="label label--clay">Web application · AI integration · General Assembly · 2026</p>
+      <h1>Digital Medication Tracker</h1>
+      <p class="sub">A multi-page Streamlit application for managing personal medications: adding medicines with their active ingredients looked up automatically, logging doses, watching refills and expiry dates, and asking an AI advisor about possible interactions.</p>
+      <div class="p-actions">
+        <a class="btn" href="https://medicationtracking.streamlit.app/" target="_blank" rel="noopener">Open live app ↗</a>
+        <a class="btn btn--line" href="https://github.com/rawanalmahoozi/Digital-Medication-Tracker" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+      <dl class="p-meta">
+        <div><dt>Role</dt><dd>Individual project, design and development</dd></div>
+        <div><dt>Timeline</dt><dd>September 2026</dd></div>
+        <div><dt>Integrations</dt><dd>NIH RxNorm API, OpenRouter (LLM)</dd></div>
+        <div><dt>Stack</dt><dd>Python, Streamlit, pandas, requests, CSV storage, Streamlit Cloud</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="row reveal" style="border-top:0;padding-top:0" aria-labelledby="overview-h">
+      <header><p class="label">Overview</p><h2 id="overview-h">What it does</h2></header>
+      <div class="prose">
+        <p>The app helps one person keep track of the medications they take. Medication details, ingredients and intake history are stored in local CSV files, and two external services make it more useful: the NIH RxNorm API fills in active ingredients by medication name, and a large language model reviews the whole medication list for possible interactions.</p>
+        <p>Each of the five pages handles one part of the workflow.</p>
+      </div>
+    </section>
+
+    <section class="row reveal" aria-labelledby="arch-h">
+      <header><p class="label">How it works</p><h2 id="arch-h">Pages and services</h2></header>
+      <div class="diagram">
+        <svg viewBox="0 0 900 300" role="img" aria-labelledby="arch-title arch-desc">
+          <title id="arch-title">Diagram of the app's structure</title>
+          <desc id="arch-desc">Five Streamlit pages read and write CSV files. The Add page calls the NIH RxNorm API for ingredients and the Advisor page sends the medication list to an LLM through OpenRouter.</desc>
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow" d="M0 0 L10 5 L0 10 z"/></marker></defs>
+          <g font-size="15">
+            <rect class="box-accent" x="20" y="20" width="160" height="44"/><text x="100" y="47" text-anchor="middle">Add medication</text>
+            <rect class="box-accent" x="20" y="74" width="160" height="44"/><text x="100" y="101" text-anchor="middle">Search</text>
+            <rect class="box-accent" x="20" y="128" width="160" height="44"/><text x="100" y="155" text-anchor="middle">Intake</text>
+            <rect class="box-accent" x="20" y="182" width="160" height="44"/><text x="100" y="209" text-anchor="middle">Advisor</text>
+            <rect class="box-accent" x="20" y="236" width="160" height="44"/><text x="100" y="263" text-anchor="middle">Medication list</text>
+            <rect class="box" x="370" y="105" width="190" height="90"/><text x="465" y="143" text-anchor="middle">CSV files</text><text class="muted" x="465" y="168" text-anchor="middle" font-size="13">meds · intake · ratings</text>
+            <rect class="box-clay" x="700" y="20" width="180" height="60"/><text x="790" y="47" text-anchor="middle">NIH RxNorm</text><text class="muted" x="790" y="68" text-anchor="middle" font-size="13">active ingredients</text>
+            <rect class="box-clay" x="700" y="182" width="180" height="60"/><text x="790" y="209" text-anchor="middle">LLM (OpenRouter)</text><text class="muted" x="790" y="230" text-anchor="middle" font-size="13">interaction review</text>
+          </g>
+          <path class="wire" d="M180 150 H370" marker-start="url(#ah)" marker-end="url(#ah)"/>
+          <path class="wire-clay" d="M180 42 H700" marker-end="url(#ah)"/>
+          <path class="wire-clay" d="M180 204 H700" marker-end="url(#ah)"/>
+          <text class="muted" x="275" y="142" text-anchor="middle" font-size="12">read / write</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(2.5rem,5vw,4rem)" aria-labelledby="pages-h">
+      <div class="split-title reveal"><span class="label label--clay">Tour</span><h2 id="pages-h">The five pages</h2></div>
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">01 · Add medication</p>
+            <h3>Ingredients filled in automatically</h3>
+            <p>The user enters a medication's name, expiry date, dosage frequency, quantity, usage, urgency and category (prescription, over-the-counter, supplement or first aid). "Fetch info" looks up its active ingredients through the RxNorm API, with manual entry if the lookup fails. The page also shows a random wellness tip.</p>
+          </div>
+          <figure><a class="shot" href="../assets/img/medication/add.webp"><img src="../assets/img/medication/add.webp" width="1600" height="740" alt="Add Medication page with a wellness tip, medication name field and Fetch info button" loading="lazy"></a><figcaption>Adding a medication, with a wellness tip shown.</figcaption></figure>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">02 · Search</p>
+            <h3>Search by ingredient or symptom</h3>
+            <p>Saved medications can be searched by active ingredient or by the symptom they treat. The app warns the user when more than one medication shares the same active ingredient.</p>
+          </div>
+          <figure><a class="shot" href="../assets/img/medication/search.webp"><img src="../assets/img/medication/search.webp" width="940" height="520" alt="Search page showing medications that treat headache" loading="lazy"></a><figcaption>Searching saved medications by symptom.</figcaption></figure>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">03 · Intake</p>
+            <h3>Logging doses</h3>
+            <p>Each dose taken is logged with one click. The app tracks the remaining quantity and works out which medications are due next from their dosage frequency.</p>
+          </div>
+          <figure><a class="shot" href="../assets/img/medication/intake.webp"><img src="../assets/img/medication/intake.webp" width="790" height="720" alt="Intake page with buttons to log each medication and a list of medications due now" loading="lazy"></a><figcaption>Logging doses and seeing what's due.</figcaption></figure>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">04 · Advisor</p>
+            <h3>An AI interaction check</h3>
+            <p>The advisor sends the current medication list, with ingredients, to a language model through OpenRouter and shows a short plain-language summary of possible interactions. Every answer is labelled as AI-generated and tells the user to confirm with a doctor or pharmacist. The API key is kept in Streamlit secrets, not in the code.</p>
+          </div>
+          <figure><a class="shot" href="../assets/img/medication/advisor.webp"><img src="../assets/img/medication/advisor.webp" width="900" height="520" alt="Interaction and Safety Advisor listing possible interactions with a disclaimer" loading="lazy"></a><figcaption>The advisor's summary, with its disclaimer.</figcaption></figure>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">05 · Medication list</p>
+            <h3>Schedule, alerts and compliance</h3>
+            <p>A dashboard lists every medication with its dosage and next intake time, warns about medications that are expired or expire within 30 days, flags those below 25% remaining, and shows a daily schedule. Users can rate each medication for compliance and sort the list by it.</p>
+          </div>
+          <figure><a class="shot" href="../assets/img/medication/schedule.webp"><img src="../assets/img/medication/schedule.webp" width="1110" height="258" alt="Medication daily schedule with intake times and star ratings" loading="lazy"></a><figcaption>The daily schedule with compliance ratings.</figcaption></figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="row reveal" aria-labelledby="notes-h">
+      <header><p class="label">Notes</p><h2 id="notes-h">Scope and limits</h2></header>
+      <div class="prose">
+        <p>This was a course project, so I deliberately used the techniques covered in class, such as <code>requests</code>, <code>.json()</code> and CSV storage, rather than a database. The AI advisor is for information only and is not a substitute for medical advice.</p>
+      </div>
+    </section>
+  </div>
+
+  <nav class="next" aria-label="Next project">
+    <div class="wrap">
+      <a href="news-api.html"><span><span class="label">Next project</span><strong>News API Client-Server Application</strong></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p style="margin:0">&copy; <span id="year">2026</span> Rawan Almahoozi</p>
+    <p style="margin:0"><a href="../index.html">Home</a></p>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

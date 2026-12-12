@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniGuide: University and Scholarship Guidance Platform | Rawan Almahoozi</title>
+<meta name="description" content="UniGuide helps students in Bahrain explore universities, programs and scholarships, with a major-recommendation quiz, a chatbot, English and Arabic, and a management portal where universities keep their own data up to date.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="UniGuide | Rawan Almahoozi">
+<meta property="og:description" content="A bilingual university and scholarship guidance platform for students in Bahrain, built with Laravel and Python.">
+<meta property="og:image" content="../assets/img/uniguide/home.webp">
+<meta name="theme-color" content="#F4EEE3">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}document.documentElement.classList.add("js");})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Rawan <em>Almahoozi</em></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html#overview">Overview</a></li>
+        <li><a href="../index.html#projects" aria-current="true">Projects</a></li>
+        <li><a href="../index.html#journey">Journey</a></li>
+        <li><a href="../index.html#skills">Skills</a></li>
+        <li><a href="../index.html#education">Education</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn theme-btn" type="button" aria-label="Switch colour theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        Menu
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap crumbs"><a href="../index.html#projects">← All projects</a></div>
+
+  <section class="p-hero">
+    <div class="wrap">
+      <p class="label label--clay">Web platform · Senior project · University of Bahrain · 2026</p>
+      <h1>UniGuide</h1>
+      <p class="sub">A platform that brings university, program and scholarship information in Bahrain together in one place. Students can explore it freely, while universities keep their own information accurate through a reviewed management portal.</p>
+      <div class="p-actions">
+        <a class="btn btn--line" href="https://github.com/rawanalmahoozi/UniGuide-V2" target="_blank" rel="noopener">View on GitHub ↗</a>
+        <span class="label" style="align-self:center">Live version coming soon</span>
+      </div>
+      <dl class="p-meta">
+        <div><dt>Role</dt><dd>Senior project in a team of three; December 2026 rework done by me</dd></div>
+        <div><dt>Timeline</dt><dd>Feb – Jun 2026, reworked Dec 2026</dd></div>
+        <div><dt>Languages</dt><dd>English and Arabic (right-to-left)</dd></div>
+        <div><dt>Stack</dt><dd>Laravel (PHP), Blade, Tailwind CSS, JavaScript, Python / FastAPI, scikit-learn</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="p-cover reveal">
+      <a class="shot" href="../assets/img/uniguide/home.webp"><img src="../assets/img/uniguide/home.webp" width="1600" height="588" alt="UniGuide homepage with a university search bar, counts of 14 universities, 175 programs and 5 scholarships, and four feature cards"></a>
+      <figcaption>The homepage: search, platform totals and the four main features.</figcaption>
+    </figure>
+
+    <section class="row reveal" aria-labelledby="overview-h">
+      <header><p class="label">Overview</p><h2 id="overview-h">The idea</h2></header>
+      <div class="prose">
+        <p>Students in Bahrain choosing what to study usually have to collect information from many university websites, scholarship providers and word of mouth. UniGuide puts that information in one place and helps students explore it: browsing universities, checking which scholarships they may qualify for, and taking a questionnaire that suggests majors matching their strengths.</p>
+        <p>UniGuide began as my senior project at the University of Bahrain, built with Intisar Hussain and Sara Bader. In December 2026 I reworked it on my own to make it more professional and trustworthy, adding a management portal with a review workflow, English and Arabic support, and a set of fixes and tests.</p>
+        <p>It currently holds 14 universities, 175 programs and 5 scholarships.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(2.5rem,5vw,4rem)" aria-labelledby="students-h">
+      <div class="split-title reveal"><span class="label label--clay">Part 1</span><h2 id="students-h">For students</h2></div>
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">University directory</p>
+            <h3>Universities, colleges and programs</h3>
+            <p>Students browse public and private universities, open a university to see its overview, admission requirements, tuition fees and scholarships, then drill into colleges and individual programs.</p>
+            <p>Program pages show the duration, a year-by-year study plan, skills gained and career paths, and can include an explanatory video. Each university page shows whether its details have been verified and when.</p>
+          </div>
+          <div class="gallery">
+            <figure><a class="shot" href="../assets/img/uniguide/directory.webp"><img src="../assets/img/uniguide/directory.webp" width="1440" height="792" alt="Directory of public universities with photos and program counts" loading="lazy"></a><figcaption>Public universities in the directory.</figcaption></figure>
+            <div class="gallery gallery--3">
+              <figure><a class="shot" href="../assets/img/uniguide/university.webp"><img src="../assets/img/uniguide/university.webp" width="521" height="565" alt="Bahrain Polytechnic page with overview, admission requirements, fees and colleges" loading="lazy"></a><figcaption>University page.</figcaption></figure>
+              <figure><a class="shot" href="../assets/img/uniguide/college.webp"><img src="../assets/img/uniguide/college.webp" width="1280" height="735" alt="School of ICT page listing its five programs" loading="lazy"></a><figcaption>College and its programs.</figcaption></figure>
+              <figure><a class="shot" href="../assets/img/uniguide/program.webp"><img src="../assets/img/uniguide/program.webp" width="497" height="702" alt="Bachelor of Networking page with a video, description, study plan, skills and career options" loading="lazy"></a><figcaption>Program page with video.</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">Scholarship finder</p>
+            <h3>Which scholarships could I get?</h3>
+            <p>Students enter their high-school cumulative average and see the scholarships whose minimum requirement they meet. Each scholarship links to its details, and the page reminds students that the average is only one condition.</p>
+          </div>
+          <figure><a class="shot" href="../assets/img/uniguide/scholarships.webp"><img src="../assets/img/uniguide/scholarships.webp" width="1175" height="796" alt="Scholarship finder with an average input and five scholarships showing their minimum averages" loading="lazy"></a><figcaption>Scholarships with their minimum required averages.</figcaption></figure>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">Find your major</p>
+            <h3>A 21-question recommendation quiz</h3>
+            <p>Students answer 21 questions about how they think and work. A separate Python service scores the answers against major profiles and suggests the top three matches with compatibility scores.</p>
+            <p>Students can then say which suggestions feel right or wrong. That feedback is saved against their own response so it can inform later improvements.</p>
+          </div>
+          <div class="gallery gallery--2">
+            <figure><a class="shot" href="../assets/img/uniguide/quiz.webp"><img src="../assets/img/uniguide/quiz.webp" width="742" height="787" alt="Find Your Perfect Major questionnaire with multiple-choice questions and a progress panel" loading="lazy"></a><figcaption>The questionnaire.</figcaption></figure>
+            <figure><a class="shot" href="../assets/img/uniguide/quiz-results.webp"><img src="../assets/img/uniguide/quiz-results.webp" width="705" height="813" alt="Results page with a best match, top three majors with scores and a feedback form" loading="lazy"></a><figcaption>Results and feedback.</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">English and Arabic</p>
+            <h3>Built for both languages</h3>
+            <p>A language switch changes the whole interface to Arabic with a right-to-left layout. Universities can add Arabic versions of their content; where none exists yet, the English text is shown rather than an invented translation.</p>
+            <p>A chatbot also answers questions about the platform from UniGuide's own data.</p>
+          </div>
+          <figure><a class="shot" href="../assets/img/uniguide/arabic.webp"><img src="../assets/img/uniguide/arabic.webp" width="978" height="795" alt="University of Bahrain page in Arabic with right-to-left layout and a verified badge" loading="lazy"></a><figcaption>A university page in Arabic, marked as verified.</figcaption></figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(2.5rem,5vw,4rem)" aria-labelledby="portal-h">
+      <div class="split-title reveal"><span class="label label--clay">Part 2</span><h2 id="portal-h">Behind the scenes</h2></div>
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">Management portal</p>
+            <h3>Universities update their own information</h3>
+            <p>University staff request an account, and nothing is created until a UniGuide reviewer approves it. A representative can then edit only their own university: its profile, colleges and programs.</p>
+            <p>Every edit is submitted for review rather than published straight away.</p>
+          </div>
+          <div class="gallery">
+            <figure><a class="shot" href="../assets/img/uniguide/portal-university.webp"><img src="../assets/img/uniguide/portal-university.webp" width="1560" height="642" alt="University representative dashboard with counts, recent submissions and how publishing works" loading="lazy"></a><figcaption>A university representative's dashboard.</figcaption></figure>
+            <div class="gallery gallery--2">
+              <figure><a class="shot" href="../assets/img/uniguide/portal-profile.webp"><img src="../assets/img/uniguide/portal-profile.webp" width="1600" height="851" alt="Editing the university profile with a Submit for review button" loading="lazy"></a><figcaption>Profile changes are submitted for review.</figcaption></figure>
+              <figure><a class="shot" href="../assets/img/uniguide/portal-programs.webp"><img src="../assets/img/uniguide/portal-programs.webp" width="1600" height="617" alt="Colleges and programs list with programs marked No details yet" loading="lazy"></a><figcaption>Colleges and programs, with missing details highlighted.</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-text">
+            <p class="label">Review workflow</p>
+            <h3>Nothing goes public unchecked</h3>
+            <p>Reviewers compare each proposed change with the current information side by side, then approve it or reject it with a note. Approving publishes the change and marks the university as verified with the month and year.</p>
+            <p>Reviewers also manage universities, scholarships and accounts, and every action is recorded in a change log. A reports area shows quiz totals, how often students disagreed with their top match, and chatbot questions the data couldn't answer.</p>
+          </div>
+          <div class="gallery">
+            <figure><a class="shot" href="../assets/img/uniguide/portal-admin.webp"><img src="../assets/img/uniguide/portal-admin.webp" width="1600" height="564" alt="Reviewer dashboard with requests waiting, universities, programs, scholarships and quick actions" loading="lazy"></a><figcaption>The reviewer's dashboard.</figcaption></figure>
+            <figure><a class="shot" href="../assets/img/uniguide/sign-in.webp"><img src="../assets/img/uniguide/sign-in.webp" width="1600" height="642" alt="Sign-in page for UniGuide admins and university staff" loading="lazy"></a><figcaption>Sign-in is only for staff; students browse without an account.</figcaption></figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="row reveal" aria-labelledby="eng-h">
+      <header><p class="label">My rework</p><h2 id="eng-h">Under the hood</h2></header>
+      <div>
+        <div class="prose">
+          <p>Alongside the new portal and Arabic support, the December rework fixed problems in the original version:</p>
+        </div>
+        <div class="facts-grid" style="margin-top:1.5rem">
+          <div><h3>Data from the database</h3><p>Homepage universities had been hardcoded; they now come from the database.</p></div>
+          <div><h3>Correct quiz feedback</h3><p>Feedback is now saved to the student's own response instead of the latest one.</p></div>
+          <div><h3>Graceful failures</h3><p>If the AI service is down, the quiz shows a friendly message and keeps the answers; the chatbot falls back to stored descriptions.</p></div>
+          <div><h3>Safer chatbot output</h3><p>Replies are inserted as plain text, closing an HTML injection risk.</p></div>
+          <div><h3>Rate limiting</h3><p>Limits on the chatbot, quiz, sign-in and sign-up.</p></div>
+          <div><h3>Cleaner code and tests</h3><p>Readable URLs, configuration in environment settings, questions moved to a config file, and 24 automated tests.</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <nav class="next" aria-label="Next project">
+    <div class="wrap">
+      <a href="medication-tracker.html"><span><span class="label">Next project</span><strong>Digital Medication Tracker</strong></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p style="margin:0">&copy; <span id="year">2026</span> Rawan Almahoozi</p>
+    <p style="margin:0"><a href="../index.html">Home</a></p>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

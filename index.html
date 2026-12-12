@@ -3,275 +3,365 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rawan's Portfolio | Cybersecurity &amp; Data Science</title>
-<meta name="description" content="Rawan Almahoozi is a cybersecurity graduate from the University of Bahrain with advanced data science training, combining security practices with data analysis.">
+<title>Rawan Almahoozi | Cybersecurity, Data Science and Software</title>
+<meta name="description" content="Rawan Almahoozi is a cybersecurity graduate from the University of Bahrain and a General Assembly Data Science Bootcamp graduate who builds practical applications across security, data and the web.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rawan's Portfolio | Cybersecurity &amp; Data Science">
-<meta property="og:description" content="Cybersecurity graduate from the University of Bahrain with advanced training in data science. Combining security practices with data analysis to investigate vulnerabilities and build data-driven technical solutions.">
-<meta name="theme-color" content="#F3EBDD">
+<meta property="og:title" content="Rawan Almahoozi | Cybersecurity, Data Science and Software">
+<meta property="og:description" content="Cybersecurity graduate and data science bootcamp graduate building practical applications across security, data and the web.">
+<meta property="og:image" content="assets/img/neuroreview/review.webp">
+<meta name="theme-color" content="#F4EEE3">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#F3EBDD; --text:#23211E; --muted:#5A554D; --sage:#4F6449; --rule:#D8CCB6; --on-sage:#F3EBDD;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
-  --bar:3.5rem;
+<link rel="stylesheet" href="assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}document.documentElement.classList.add("js");})();</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rawan Almahoozi",
+  "jobTitle": "Cybersecurity graduate",
+  "email": "mailto:rawan3almahoozi@gmail.com",
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "University of Bahrain"},
+    {"@type": "EducationalOrganization", "name": "General Assembly"}
+  ],
+  "knowsAbout": ["Cybersecurity", "Data science", "Machine learning", "Web development"],
+  "sameAs": ["https://www.linkedin.com/in/rawanalmahoozi", "https://github.com/rawanalmahoozi"]
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#1C1B19;--text:#EDE6D8;--muted:#B3AB9C;--sage:#A9BDA1;--rule:#37342F;--on-sage:#1C1B19}
-}
-:root[data-theme="dark"]{--bg:#1C1B19;--text:#EDE6D8;--muted:#B3AB9C;--sage:#A9BDA1;--rule:#37342F;--on-sage:#1C1B19}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 1rem)}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--serif);font-size:1.125rem;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:var(--text);text-decoration-color:var(--sage);text-underline-offset:.2em;text-decoration-thickness:1px;transition:color .2s,text-decoration-color .2s}
-a:hover{color:var(--sage);text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--sage);outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-999px;top:0;background:var(--text);color:var(--bg);padding:.6rem 1rem;z-index:100;font-family:var(--mono);font-size:.9rem}
-.skip:focus{left:0}
-
-/* Terminal bookmark index */
-.index{position:fixed;z-index:50;top:0;left:0;right:0;height:var(--bar);background:var(--bg);border-bottom:1px solid var(--rule);display:flex;align-items:center;padding:0 1rem;gap:.5rem}
-.prompt{display:none;font-family:var(--mono);font-size:.875rem;color:var(--muted);margin:0}
-.prompt b{font-weight:500;color:var(--sage)}
-.index ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem;overflow-x:auto;flex:1;scrollbar-width:none}
-.index ul::-webkit-scrollbar{display:none}
-.index li{flex:none}
-.index a{position:relative;display:block;font-family:var(--mono);font-size:.9375rem;color:var(--muted);text-decoration:none;padding:.75rem .6rem;line-height:1.2}
-.index a:hover{color:var(--text)}
-.index a[aria-current="true"]{color:var(--text)}
-.index a::before{content:"";position:absolute;top:0;left:.6rem;width:.7rem;height:0;background:var(--sage);clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%);transition:height .3s ease}
-.index a[aria-current="true"]::before{height:1.1rem}
-.theme{flex:none;font-family:var(--mono);font-size:.875rem;color:var(--muted);background:none;border:1px solid var(--rule);border-radius:3px;padding:.4rem .7rem;cursor:pointer;transition:color .2s,border-color .2s}
-.theme:hover{color:var(--text);border-color:var(--sage)}
-
-main{padding:calc(var(--bar) + 2.5rem) 1.5rem 3rem;max-width:44rem;margin:0 auto}
-section{padding:3.5rem 0;border-top:1px solid var(--rule)}
-section:first-child{border-top:0;padding-top:1rem}
-h1,h2,h3{font-weight:400;margin:0;line-height:1.1}
-h1{font-size:clamp(3rem,13vw,5.75rem);letter-spacing:-.02em}
-h1 em{display:block}
-h2{font-size:clamp(1.9rem,6vw,2.4rem);margin-bottom:1.25rem}
-h3{font-family:var(--mono);font-size:.9375rem;font-weight:500;color:var(--sage);margin-bottom:.5rem}
-.role{font-family:var(--mono);font-size:.9375rem;color:var(--sage);margin:0 0 1.25rem}
-.statement{font-size:1.3rem;line-height:1.55;max-width:34rem;margin:1.75rem 0 2rem}
-.btn{display:inline-block;font-family:var(--mono);font-size:.9375rem;background:var(--sage);color:var(--on-sage);text-decoration:none;padding:.8rem 1.3rem;border-radius:2px;transition:background .2s,color .2s}
-.btn:hover{background:var(--text);color:var(--bg)}
-.finding{border-left:3px solid var(--sage);padding:.25rem 0 .25rem 1.1rem;margin:1.75rem 0 0;font-style:italic;color:var(--muted)}
-.entries{list-style:none;margin:0;padding:0}
-.entries li{display:grid;gap:.15rem;padding:.85rem 0;border-bottom:1px solid var(--rule)}
-.group{margin-top:2rem}
-.group:first-of-type{margin-top:0}
-.project{padding:2.25rem 0;border-bottom:1px solid var(--rule)}
-.project:first-of-type{padding-top:.5rem}
-.project:last-of-type{border-bottom:0}
-.kind{font-family:var(--mono);font-size:.875rem;color:var(--muted);margin:0 0 .4rem}
-.project h3{font-family:var(--serif);font-size:clamp(1.45rem,4.5vw,1.75rem);line-height:1.2;color:var(--text);margin:0 0 1rem}
-.key{border-left:3px solid var(--sage);padding:.2rem 0 .2rem 1.1rem;margin:0 0 1.1rem}
-.key span{display:block;font-family:var(--mono);font-size:.875rem;color:var(--sage);margin-bottom:.15rem}
-.key p{margin:0;font-size:1.1875rem;line-height:1.5}
-.project>p{margin:0 0 1rem}
-.tools{font-family:var(--mono);font-size:.9375rem;line-height:1.6;color:var(--muted)}
-.links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
-.btn-line{background:transparent;color:var(--text);border:1px solid var(--sage);padding:calc(.8rem - 1px) calc(1.3rem - 1px)}
-.btn-line:hover{background:var(--sage);color:var(--on-sage)}
-.skills-ledger dd{font-size:1.125rem;line-height:1.6}
-.ledger{margin:0}
-.ledger div{display:grid;gap:.2rem;padding:1.1rem 0;border-bottom:1px solid var(--rule)}
-.ledger dt{font-family:var(--mono);font-size:.875rem;color:var(--muted)}
-.ledger dd{margin:0;font-size:1.25rem}
-.ledger small{display:block;font-size:1.0625rem;color:var(--muted)}
-.contact-list{list-style:none;margin:0;padding:0}
-.contact-list li{display:grid;gap:.1rem;padding:.9rem 0;border-bottom:1px solid var(--rule)}
-.contact-list span{font-family:var(--mono);font-size:.875rem;color:var(--muted)}
-.contact-list a{overflow-wrap:anywhere}
-footer{max-width:44rem;margin:0 auto;padding:1.5rem 1.5rem 3rem;border-top:1px solid var(--rule);font-family:var(--mono);font-size:.875rem;color:var(--muted)}
-
-@media (min-width:640px){
-  .entries li{grid-template-columns:1fr}
-  .ledger div{grid-template-columns:9rem 1fr;gap:1.5rem}
-}
-@media (min-width:640px){.ledger.skills-ledger div{grid-template-columns:11rem 1fr}}
-@media (min-width:960px){
-  :root{--bar:0rem}
-  .index{top:0;bottom:0;right:auto;width:15.5rem;height:auto;flex-direction:column;align-items:stretch;justify-content:flex-start;border-bottom:0;border-right:1px solid var(--rule);padding:3rem 1.5rem 2rem 2.25rem;gap:1.25rem}
-  .prompt{display:block;line-height:1.7}
-  .index ul{flex-direction:column;overflow:visible;flex:none;gap:0}
-  .index a{padding:.45rem 0 .45rem 0;font-size:1rem}
-  .index a::before{left:-1.1rem;top:.3rem;width:.7rem}
-  .index a[aria-current="true"]::before{height:1.5rem}
-  .theme{align-self:flex-start;margin-top:auto}
-  main{padding:5rem 3rem 3rem 18.5rem;max-width:none;margin:0}
-  main>section{max-width:40rem}
-  footer{max-width:none;margin:0;padding:1.5rem 3rem 3rem 18.5rem}
-  html{scroll-padding-top:2rem}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{transition:none!important}
-}
-</style>
+</script>
 </head>
 <body>
-<a class="skip" href="#about">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="index">
-  <nav aria-label="Sections">
-    <ul>
-      <li><a href="#top">./home</a></li>
-      <li><a href="#about">./about</a></li>
-      <li><a href="#projects">./projects</a></li>
-      <li><a href="#skills">./skills</a></li>
-      <li><a href="#education">./education</a></li>
-      <li><a href="#contact">./contact</a></li>
-    </ul>
-  </nav>
-  <button class="theme" id="theme" type="button" aria-label="Switch colour theme">theme: light</button>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Rawan <em>Almahoozi</em></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <!-- Future AI assistant: an "Ask about Rawan" button goes here and opens a side panel. -->
+      <button class="icon-btn theme-btn" type="button" aria-label="Switch colour theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        Menu
+      </button>
+    </div>
+  </div>
 </header>
 
-<main>
-  <section id="top" aria-labelledby="name">
-    <p class="role">Cybersecurity Graduate &amp; Data Science Specialist</p>
-    <h1 id="name">Rawan <em>Almahoozi</em></h1>
-    <p class="statement">Cybersecurity graduate from the University of Bahrain with advanced training in data science. Focused on combining security practices with data analysis to investigate vulnerabilities and build data-driven technical solutions.</p>
-    <a class="btn" href="#projects">See my projects</a>
-  </section>
+<main id="main">
 
-  <section id="about" aria-labelledby="about-h">
-    <h2 id="about-h">About</h2>
-    <p>I graduated in cybersecurity from the University of Bahrain and have since completed advanced data science training. I am passionate about bringing security practices and data-driven methods together to analyse vulnerabilities and build robust, user-centred technical solutions.</p>
-    <p class="finding">Security asks what could go wrong. Data analysis helps show where to look first.</p>
-  </section>
-
-  <section id="projects" aria-labelledby="projects-h">
-    <h2 id="projects-h">Projects</h2>
-
-    <article class="project" aria-labelledby="p1">
-      <p class="kind">Research</p>
-      <h3 id="p1">Enhancing IoT Security in Vehicles and Transportation Using Federated Learning and Blockchain</h3>
-      <div class="key"><span>Outcome</span><p>The proposed approach could improve privacy, resilience against attacks, scalability and accountability in smart transportation systems.</p></div>
-      <p>I researched security and privacy risks in smart vehicles, particularly data privacy and poisoning attacks. I then put forward a theoretical approach that combines federated learning and blockchain to keep data decentralised while improving security and trust.</p>
-      <p class="tools">Tools: Overleaf, LaTeX</p>
-      <p class="links"><a class="btn btn-line" href="https://www.overleaf.com/read/mfvbyqtvqtxv#3fc27a" target="_blank" rel="noopener">Read the paper</a></p>
-    </article>
-
-    <article class="project" aria-labelledby="p2">
-      <p class="kind">Client-server application</p>
-      <h3 id="p2">News API Client-Server Application</h3>
-      <div class="key"><span>Outcome</span><p>A working news application that serves multiple clients at once, displays news in a readable format and keeps a record of client requests.</p></div>
-      <p>Users needed an easy way to request and browse news through a client-server architecture that supports multiple connections. I built a Python application using TCP sockets, multithreading and a Tkinter interface. The server retrieves headlines and sources from NewsAPI and records client requests and activity in JSON files, while the client lets users search by keyword, category and country.</p>
-      <p class="tools">Tools: Python, TCP/IP socket programming, multithreading, Tkinter, NewsAPI, JSON, Requests library, client-server architecture</p>
-      <p class="links"><a class="btn btn-line" href="https://github.com/rawanalmahoozi/-ITNE352-Project-Group-A13" target="_blank" rel="noopener">View on GitHub</a></p>
-    </article>
-
-    <article class="project" aria-labelledby="p3">
-      <p class="kind">Web application</p>
-      <h3 id="p3">Digital Medication Tracker</h3>
-      <div class="key"><span>Outcome</span><p>Improved medication adherence and fewer missed doses.</p></div>
-      <p>Patients needed a reliable way to manage daily medication schedules, so I built a web application that tracks dosages and sends automated reminders.</p>
-      <p class="tools">Tools: Python, Streamlit, Pandas, NIH RxNorm API, OpenRouter API, CSV, LLM and AI integration, Streamlit Cloud</p>
-      <p class="links"><a class="btn btn-line" href="https://medicationtracking.streamlit.app/" target="_blank" rel="noopener">Open live app</a><a class="btn btn-line" href="https://github.com/rawanalmahoozi/Digital-Medication-Tracker" target="_blank" rel="noopener">View on GitHub</a></p>
-    </article>
-
-    <article class="project" aria-labelledby="p4">
-      <p class="kind">Data analysis</p>
-      <h3 id="p4">Chemicals in Cosmetics in the State of California</h3>
-      <div class="key"><span>Dataset</span><p>Over 112,000 records of reported chemicals, product categories, reporting dates and product discontinuation.</p></div>
-      <p>The goal was to identify patterns in chemical reporting and to examine whether chemical characteristics were associated with product discontinuation. The work covered data cleaning, exploratory data analysis and visualisation.</p>
-      <p class="tools">Tools: Python, Pandas, Jupyter Notebook, Matplotlib, Seaborn</p>
-      <p class="links"><a class="btn btn-line" href="https://github.com/rawanalmahoozi/Chemical-in-Cosmetics-in-the-state-of-California" target="_blank" rel="noopener">View on GitHub</a></p>
-    </article>
-  </section>
-
-  <section id="skills" aria-labelledby="skills-h">
-    <h2 id="skills-h">Skills</h2>
-    <dl class="ledger skills-ledger">
-      <div><dt>Programming and tools</dt><dd>Python, Java, PHP, JavaScript, HTML and CSS, Laravel, Pandas, GitHub, Software Development</dd></div>
-      <div><dt>Data science and analytics</dt><dd>Data Analysis, Pattern Recognition, Power BI Visualisation, SQL Queries, Database Management</dd></div>
-      <div><dt>Cybersecurity and systems</dt><dd>Penetration Testing, Wireshark, Burp Suite, Autopsy, Linux System, System Security, Vulnerability Analysis, Threat Analysis, Threat Intelligence</dd></div>
-      <div><dt>Soft skills</dt><dd>Analytical Thinking, Observation, Problem Solving, Teamwork, Communication, Time Management, Multitasking</dd></div>
-      <div><dt>Languages</dt><dd>Arabic (native), English (fluent), Turkish (intermediate)</dd></div>
-    </dl>
-  </section>
-
-  <section id="education" aria-labelledby="edu-h">
-    <h2 id="edu-h">Education and training</h2>
-    <dl class="ledger">
+  <!-- ========== Hero ========== -->
+  <section class="hero" id="top" aria-labelledby="name">
+    <div class="wrap">
       <div>
-        <dt>2026</dt>
-        <dd>B.S. in Cybersecurity<small>University of Bahrain</small></dd>
+        <p class="label label--sage">Cybersecurity · Data science · Software development</p>
+        <h1 id="name">Rawan <em>Almahoozi</em></h1>
+        <p class="hero-intro">Cybersecurity graduate from the University of Bahrain and Data Science Bootcamp graduate from General Assembly. I build practical applications across security, data and the web, from a deep learning assistant for reviewing EEG recordings to a bilingual university guidance platform.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects">Explore my projects</a>
+          <a class="btn btn--quiet" href="#journey">My journey <span aria-hidden="true">→</span></a>
+        </div>
       </div>
-      <div>
-        <dt>Training</dt>
-        <dd>Data Science Bootcamp</dd>
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="signal" viewBox="0 0 520 300">
+          <line class="base" x1="0" y1="150" x2="520" y2="150"/>
+          <line class="tick" x1="170" y1="138" x2="170" y2="162"/>
+          <line class="tick" x1="340" y1="138" x2="340" y2="162"/>
+          <path class="trace" d="M8 150 H40 V110 H66 V190 H92 V122 H118 V150 H140 V128 H156 V150 H176 L186 122 L194 196 L202 70 L210 222 L218 96 L226 176 L234 122 L242 170 L250 134 L258 160 L266 141 L276 156 L288 146 L300 152 L314 148 L340 150"/>
+          <path class="link" d="M340 150 L362 172 L392 136 L420 154 L448 110 L476 124 L504 82"/>
+          <circle class="dot" cx="362" cy="172" r="5"/>
+          <circle class="dot" cx="392" cy="136" r="5"/>
+          <circle class="dot" cx="420" cy="154" r="5"/>
+          <circle class="dot" cx="448" cy="110" r="5"/>
+          <circle class="dot" cx="476" cy="124" r="5"/>
+          <circle class="dot" cx="504" cy="82" r="5"/>
+          <text x="40" y="250">security</text>
+          <text x="215" y="250">signals</text>
+          <text x="400" y="250">data</text>
+        </svg>
       </div>
-    </dl>
+    </div>
   </section>
 
-  <section id="contact" aria-labelledby="contact-h">
-    <h2 id="contact-h">Contact</h2>
-    <ul class="contact-list">
-      <li><span>Email</span><a href="mailto:rawan3almahoozi@gmail.com">rawan3almahoozi@gmail.com</a></li>
-      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/rawanalmahoozi" target="_blank" rel="noopener">linkedin.com/in/rawanalmahoozi</a></li>
-      <li><span>GitHub</span><a href="https://github.com/rawanalmahoozi" target="_blank" rel="noopener">github.com/rawanalmahoozi</a></li>
-    </ul>
+  <!-- ========== Overview ========== -->
+  <section class="section" id="overview" aria-labelledby="overview-h">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index">01 / Overview</span>
+        <h2 id="overview-h">Three areas, one way of working</h2>
+        <p>My background combines cybersecurity, data science, software development and data analysis. I enjoy exploring different areas of technology and building practical applications that solve real problems.</p>
+      </header>
+
+      <div class="areas reveal">
+        <article class="area">
+          <p class="label label--clay">Security</p>
+          <h3>Cybersecurity</h3>
+          <p>A degree in cybersecurity, hands-on work with security tools, and research into protecting connected vehicles. During my internship I wrote and delivered a cybersecurity awareness training module for staff.</p>
+          <p class="tools">Threat analysis · Penetration testing fundamentals · Wireshark · Burp Suite · Autopsy</p>
+        </article>
+        <article class="area">
+          <p class="label label--clay">Data and AI</p>
+          <h3>Data science</h3>
+          <p>Cleaning, exploring and modelling data in Python, from exploratory analysis to deep learning. My capstone trained a 1D convolutional neural network on EEG recordings.</p>
+          <p class="tools">Python · pandas · NumPy · SQL · scikit-learn · Keras · Power BI</p>
+        </article>
+        <article class="area">
+          <p class="label label--clay">Building</p>
+          <h3>Software development</h3>
+          <p>Web platforms and tools people can use: a Laravel platform with a management portal, Streamlit applications, and a multithreaded client-server program.</p>
+          <p class="tools">Laravel · PHP · JavaScript · HTML and CSS · Streamlit · REST APIs</p>
+        </article>
+      </div>
+
+      <dl class="facts reveal">
+        <div class="fact"><dt class="sr-only">Degree</dt><dd style="margin:0"><strong>B.Sc. in Cybersecurity</strong><span>University of Bahrain · 2026</span></dd></div>
+        <div class="fact"><dt class="sr-only">Training</dt><dd style="margin:0"><strong>Data Science Bootcamp</strong><span>General Assembly · 2026</span></dd></div>
+        <div class="fact"><dt class="sr-only">Experience</dt><dd style="margin:0"><strong>IT internship</strong><span>Electricity and Water Authority · 2026</span></dd></div>
+        <div class="fact"><dt class="sr-only">Languages</dt><dd style="margin:0"><strong>Arabic · English · Turkish</strong><span>Native · Fluent · Intermediate</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ========== Projects ========== -->
+  <section class="section" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index">02 / Projects</span>
+        <h2 id="projects-h">Selected projects</h2>
+        <p>Each project has its own page showing what it does, how it works and what I built, with screenshots from the actual applications.</p>
+      </header>
+
+      <a class="featured reveal" href="projects/neuroreview.html">
+        <div class="featured-body">
+          <p class="label label--clay">Featured · Data Science Capstone · 2026</p>
+          <h3>NeuroReview</h3>
+          <p>An EEG seizure detection and review assistant. A 1D convolutional neural network scans long EEG recordings and highlights segments that may contain seizure activity. Specialists then review each event, record their decision and export a PDF report.</p>
+          <p class="stack">Python · Keras / TensorFlow · MNE · Streamlit · ReportLab · SQLite</p>
+          <span class="more">View project <span aria-hidden="true">→</span></span>
+        </div>
+        <div class="featured-media">
+          <img src="assets/img/neuroreview/review.webp" width="1600" height="668" alt="NeuroReview review screen showing an 18-channel EEG tracing with the flagged period shaded" loading="lazy">
+          <img src="assets/img/neuroreview/dashboard.webp" width="1600" height="458" alt="NeuroReview dashboard with counts of recordings, flagged events and reviews" loading="lazy">
+        </div>
+      </a>
+
+      <div class="project-grid">
+        <a class="tile reveal" href="projects/uniguide.html">
+          <div class="tile-media"><img src="assets/img/uniguide/home.webp" width="1600" height="588" alt="UniGuide homepage with university search and feature cards" loading="lazy"></div>
+          <div class="tile-head"><p class="label">Web platform · Senior project</p><p class="label">2026</p></div>
+          <h3>UniGuide</h3>
+          <p>A bilingual platform that helps students in Bahrain explore universities, programs and scholarships, with a major-recommendation quiz and a management portal for universities.</p>
+          <p class="stack">Laravel · PHP · JavaScript · Python / FastAPI</p>
+        </a>
+
+        <a class="tile reveal" href="projects/medication-tracker.html">
+          <div class="tile-media"><img src="assets/img/medication/add.webp" width="1600" height="740" alt="Digital Medication Tracker add-medication page with a wellness tip" loading="lazy"></div>
+          <div class="tile-head"><p class="label">Web application · AI integration</p><p class="label">2026</p></div>
+          <h3>Digital Medication Tracker</h3>
+          <p>A multi-page Streamlit app for managing personal medications, logging doses and tracking refills and expiry, with an AI advisor that reviews possible interactions.</p>
+          <p class="stack">Python · Streamlit · pandas · NIH RxNorm API · OpenRouter</p>
+        </a>
+
+        <a class="tile reveal" href="projects/news-api.html">
+          <div class="tile-media"><img src="assets/img/news/results.webp" width="761" height="797" alt="News Client window listing top headlines returned by the server" loading="lazy"></div>
+          <div class="tile-head"><p class="label">Networking · Client-server</p><p class="label">2024</p></div>
+          <h3>News API Client-Server Application</h3>
+          <p>A multithreaded TCP server that fetches news from NewsAPI for several clients at once, with a Tkinter client for searching headlines and sources.</p>
+          <p class="stack">Python · TCP sockets · Threading · Tkinter · NewsAPI · JSON</p>
+        </a>
+
+        <a class="tile reveal" href="projects/iot-security.html">
+          <div class="tile-media">
+            <svg viewBox="0 0 800 500" role="img" aria-label="Diagram: vehicles train locally and share model updates through a blockchain ledger" style="width:100%;height:100%;display:block">
+              <rect width="800" height="500" fill="var(--surface)"/>
+              <g font-family="IBM Plex Mono, monospace" font-size="20" fill="var(--text)">
+                <rect x="60" y="80" width="190" height="70" fill="var(--bg)" stroke="var(--sage)" stroke-width="2"/><text x="155" y="122" text-anchor="middle">Vehicle A</text>
+                <rect x="60" y="215" width="190" height="70" fill="var(--bg)" stroke="var(--sage)" stroke-width="2"/><text x="155" y="257" text-anchor="middle">Vehicle B</text>
+                <rect x="60" y="350" width="190" height="70" fill="var(--bg)" stroke="var(--sage)" stroke-width="2"/><text x="155" y="392" text-anchor="middle">Vehicle C</text>
+                <rect x="470" y="170" width="270" height="160" fill="var(--bg)" stroke="var(--clay)" stroke-width="2"/>
+                <text x="605" y="235" text-anchor="middle">Blockchain</text><text x="605" y="265" text-anchor="middle">ledger</text>
+              </g>
+              <g stroke="var(--sage)" stroke-width="2" fill="none"><path d="M250 115 C360 115 370 230 470 230"/><path d="M250 250 H470"/><path d="M250 385 C360 385 370 270 470 270"/></g>
+              <text x="360" y="470" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="var(--muted)">model updates, not raw data</text>
+            </svg>
+          </div>
+          <div class="tile-head"><p class="label">Security research · Co-authored paper</p><p class="label">University of Bahrain</p></div>
+          <h3>Enhancing IoT Security in Vehicles and Transportation</h3>
+          <p>A proposed framework combining federated learning and blockchain to protect privacy and resist poisoning attacks in connected vehicles.</p>
+          <p class="stack">Federated learning · Blockchain · IoT security · LaTeX</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Journey ========== -->
+  <section class="section" id="journey" aria-labelledby="journey-h">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index">03 / Journey</span>
+        <h2 id="journey-h">From security to data</h2>
+      </header>
+
+      <div class="about reveal">
+        <blockquote><p style="margin:0">Security asks what could go wrong. Data analysis helps show where to look first.</p></blockquote>
+        <div>
+          <p>I studied cybersecurity at the University of Bahrain, where I worked on networking, web development and security research. After graduating, I joined General Assembly's Data Science Bootcamp to extend that foundation into data analysis, machine learning and deep learning.</p>
+          <p style="margin:0">I'm most interested in work that brings these disciplines together: applying data-driven methods to real problems, and building tools that are clear, careful and useful to the people who rely on them.</p>
+        </div>
+      </div>
+
+      <ol class="timeline reveal">
+        <li>
+          <time>Sep 2021</time>
+          <h3>Cybersecurity degree begins</h3>
+          <p>Started the B.Sc. in Cybersecurity at the University of Bahrain.</p>
+        </li>
+        <li>
+          <time>Nov–Dec 2024</time>
+          <h3>News API application</h3>
+          <p>Built a multithreaded client-server news application in Python for a networking course.</p>
+        </li>
+        <li>
+          <time>Feb–Jun 2026</time>
+          <h3>UniGuide senior project</h3>
+          <p>Developed a university and scholarship guidance platform for students in Bahrain, as a team of three.</p>
+        </li>
+        <li>
+          <time>Jul–Sep 2026</time>
+          <h3>IT internship</h3>
+          <p>Information System Department, Electricity and Water Authority. Rotated through IT infrastructure divisions, supported the IT help desk and delivered a cybersecurity awareness training module.</p>
+        </li>
+        <li class="is-key">
+          <time>Aug 2026</time>
+          <h3>Graduated</h3>
+          <p>Completed the B.Sc. in Cybersecurity at the University of Bahrain.</p>
+        </li>
+        <li class="is-key">
+          <time>Sep–Nov 2026</time>
+          <h3>Data Science Bootcamp</h3>
+          <p>General Assembly. Built the Digital Medication Tracker, then NeuroReview as my capstone.</p>
+        </li>
+        <li>
+          <time>Dec 2026</time>
+          <h3>UniGuide, reworked</h3>
+          <p>Rebuilt UniGuide on my own with a management portal, a review workflow and English and Arabic support.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ========== Skills ========== -->
+  <section class="section" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index">04 / Skills</span>
+        <h2 id="skills-h">Skills and tools</h2>
+      </header>
+      <div class="skills reveal">
+        <div class="skill-group">
+          <h3>Cybersecurity</h3>
+          <ul><li>Threat analysis</li><li>Security awareness</li><li>Security policies and best practices</li><li>Penetration testing fundamentals</li><li>Wireshark</li><li>Burp Suite</li><li>Autopsy</li><li>Cisco Packet Tracer</li><li>Linux</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Programming and development</h3>
+          <ul><li>Python</li><li>Java</li><li>PHP</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Laravel</li><li>Streamlit</li><li>REST APIs</li><li>Socket programming</li><li>GitHub</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Data science and analytics</h3>
+          <ul><li>Python</li><li>SQL</li><li>pandas</li><li>NumPy</li><li>Data cleaning</li><li>Exploratory data analysis</li><li>Data visualisation</li><li>Matplotlib</li><li>Power BI</li><li>Jupyter Notebook</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Machine learning and deep learning</h3>
+          <ul><li>Data preprocessing</li><li>Feature engineering</li><li>Predictive modelling</li><li>Model evaluation</li><li>scikit-learn</li><li>Keras / TensorFlow</li><li>1D CNNs</li><li>MNE (EEG signals)</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Professional skills</h3>
+          <ul><li>Analytical thinking</li><li>Problem solving</li><li>Attention to detail</li><li>Teamwork</li><li>Communication</li><li>Multitasking</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul><li>Arabic (native)</li><li>English (fluent)</li><li>Turkish (intermediate)</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Education ========== -->
+  <section class="section" id="education" aria-labelledby="education-h">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="section-index">05 / Education</span>
+        <h2 id="education-h">Education and training</h2>
+      </header>
+      <div class="edu reveal">
+        <div>
+          <h3 class="col-title">Education</h3>
+          <ol class="ledger">
+            <li>
+              <span class="when">Sep 2021 – Aug 2026</span>
+              <div><h3>Bachelor of Science in Cybersecurity</h3><p>University of Bahrain</p></div>
+            </li>
+            <li>
+              <span class="when">Sep – Nov 2026</span>
+              <div><h3>Data Science Bootcamp</h3><p>General Assembly, Bahrain</p></div>
+            </li>
+            <li>
+              <span class="when">Jul – Sep 2026</span>
+              <div><h3>Internship Trainee, Information System Department</h3><p>Electricity and Water Authority, Bahrain</p></div>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="col-title">Certifications and workshops</h3>
+          <ul class="certs">
+            <li><strong>Power BI Data Analysis</strong><span>ThinkSmart (Microsoft Certified) · Aug 2025</span></li>
+            <li><strong>Essentials of Career Development</strong><span>ThinkSmart · Jul 2025</span></li>
+            <li><strong>Incident Response Training Workshop</strong><span>First Youth Cybersecurity Forum · 2025</span></li>
+            <li><strong>Enhancing Software and Mobile Defense with Static Analysis (CTF challenge)</strong><span>ASICS DEF CON, Bahrain · 2025</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Contact ========== -->
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact reveal">
+      <div>
+        <span class="section-index">06 / Contact</span>
+        <h2 id="contact-h" style="margin-top:.75rem">Let's <em>talk.</em></h2>
+        <p class="contact-lead">I'm open to opportunities in cybersecurity, data science and software development. The quickest way to reach me is by email.</p>
+      </div>
+      <ul class="contact-list">
+        <li><a href="mailto:rawan3almahoozi@gmail.com"><span>Email</span><strong>rawan3almahoozi@gmail.com</strong></a></li>
+        <li><a href="https://www.linkedin.com/in/rawanalmahoozi" target="_blank" rel="noopener"><span>LinkedIn</span><strong>in/rawanalmahoozi ↗</strong></a></li>
+        <li><a href="https://github.com/rawanalmahoozi" target="_blank" rel="noopener"><span>GitHub</span><strong>rawanalmahoozi ↗</strong></a></li>
+      </ul>
+    </div>
   </section>
 </main>
 
-<footer>
-  <p>&copy; <span id="year">2026</span> Rawan Almahoozi</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <p style="margin:0">&copy; <span id="year">2026</span> Rawan Almahoozi</p>
+    <p style="margin:0"><a href="#top">Back to top ↑</a></p>
+  </div>
 </footer>
 
-<script>
-(function(){
-  var root=document.documentElement;
-  var btn=document.getElementById('theme');
-  var mq=window.matchMedia('(prefers-color-scheme: dark)');
-  var saved=null;
-  try{saved=localStorage.getItem('theme');}catch(e){}
-  function current(){
-    var t=root.getAttribute('data-theme');
-    return t?t:(mq.matches?'dark':'light');
-  }
-  function apply(t){
-    root.setAttribute('data-theme',t);
-    btn.textContent='theme: '+t;
-    var meta=document.querySelector('meta[name="theme-color"]');
-    if(meta){meta.setAttribute('content',t==='dark'?'#1C1B19':'#F3EBDD');}
-  }
-  if(saved==='light'||saved==='dark'){apply(saved);}else{btn.textContent='theme: '+current();}
-  btn.addEventListener('click',function(){
-    var next=current()==='dark'?'light':'dark';
-    apply(next);
-    try{localStorage.setItem('theme',next);}catch(e){}
-  });
-
-  document.getElementById('year').textContent=new Date().getFullYear();
-
-  var links=Array.prototype.slice.call(document.querySelectorAll('.index a'));
-  var map={};
-  links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
-  function setActive(id){
-    links.forEach(function(a){a.removeAttribute('aria-current');});
-    if(map[id]){
-      map[id].setAttribute('aria-current','true');
-      if(window.innerWidth<960){
-        var ul=map[id].closest('ul');
-        var target=map[id].offsetLeft-ul.clientWidth/2+map[id].offsetWidth/2;
-        ul.scrollLeft=target;
-      }
-    }
-  }
-  setActive('top');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){if(e.isIntersecting){setActive(e.target.id);}});
-    },{rootMargin:'-35% 0px -60% 0px'});
-    document.querySelectorAll('main section').forEach(function(s){io.observe(s);});
-  }
-})();
-</script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
